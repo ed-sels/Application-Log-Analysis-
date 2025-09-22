@@ -1,0 +1,20 @@
+[2025-09-22 18:38:26] INFO    [AppServer] - User login successful - userID: 3307
+[2025-09-22 18:38:27] ERROR   [PaymentService] - Database connection timeout for query: SELECT * FROM users WHERE status='active'
+[2025-09-22 18:38:28] ERROR   [AppServer] - Payment failed: Gateway connection timeout - TransactionID: TXN6701
+[2025-09-22 18:38:29] ERROR   [AppServer] - Payment failed: Gateway connection timeout - TransactionID: TXN9876
+[2025-09-22 18:38:30] INFO    [PaymentService] - Product inventory updated - ProductID: 3491
+[2025-09-22 18:38:31] ERROR   [InventoryService] - Database connection timeout for query: SELECT * FROM users WHERE status='active'
+[2025-09-22 18:38:32] ERROR   [InventoryService] - Payment failed: Gateway connection timeout - TransactionID: TXN3392
+[2025-09-22 18:38:33] INFO    [Database] - User login successful - userID: 2983
+[2025-09-22 18:38:34] WARNING [Database] - High memory usage detected: 4524% utilization
+[2025-09-22 18:38:35] WARNING [AuthService] - High memory usage detected: 4047% utilization
+[2025-09-22 18:38:36] INFO    [InventoryService] - Product inventory updated - ProductID: 8256
+[2025-09-22 18:38:37] INFO    [AppServer] - Product inventory updated - ProductID: 7844
+[2025-09-22 18:38:38] WARNING [AuthService] - Query execution time unusually high (4600 seconds)
+[2025-09-22 18:38:39] ERROR   [Database] - Repeated database connection timeout - pool limit exceeded
+[2025-09-22 18:38:40] ERROR   [AppServer] - Payment failed: Gateway connection timeout - TransactionID: TXN1062
+[2025-09-22 18:38:41] INFO    [PaymentService] - Scaling additional server instance initiated
+[2025-09-22 18:38:42] WARNING [AuthService] - CPU usage spiked to 4875%
+[2025-09-22 18:38:43] WARNING [AuthService] - High memory usage detected: 2551% utilization
+[2025-09-22 18:38:44] WARNING [AppServer] - Query execution time unusually high (3793 seconds)
+[2025-09-22 18:38:45] WARNING [AuthService] - Query execution time unusually high (253 seconds)
